@@ -29,7 +29,7 @@
         "type": "node",
         "_id_closest": 25837762,
         "_type_closest": "way",
-        "_lat_closest": 43.3405151,
+        "_lat_closest": 43.3405183,
         "_lon_closest": -79.8084371,
         "_distance_meters": 109.0,
         "_under_one_minute": 0,
@@ -1039,7 +1039,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "1505",
         "addr:postcode": "L7P 3B6",
-        "addr:province": "On",
+        "addr:province": "Ontario",
         "addr:street": "Guelph Line",
         "amenity": "restaurant",
         "cuisine": "sushi",
@@ -2939,7 +2939,13 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "547",
+        "addr:postcode": "L7R 2G6",
+        "addr:province": "Ontario",
+        "addr:street": "Brant Street",
         "amenity": "bank",
+        "atm": "yes",
         "brand": "Scotiabank",
         "brand:wikidata": "Q451476",
         "brand:wikipedia": "en:Scotiabank",
@@ -2994,6 +3000,13 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "537",
+        "addr:postcode": "L7R 2G6",
+        "addr:province": "Ontario",
+        "addr:street": "Brant Street",
+        "name": "Ray's Food Mart Convenience",
+        "phone": "+1-905-634-5470",
         "shop": "convenience",
         "id": 621417437,
         "type": "node",
@@ -3126,7 +3139,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "2025",
         "addr:postcode": "L7P 4M8",
-        "addr:province": "On",
+        "addr:province": "Ontario",
         "addr:street": "Guelph Line",
         "amenity": "fast_food",
         "brand": "Gino's Pizza",
@@ -3906,15 +3919,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.803708,
-          43.40487
+          -79.803814,
+          43.404854
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2435",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "brand": "Dollarama",
         "brand:wikidata": "Q3033947",
         "brand:wikipedia": "en:Dollarama",
+        "check_date": "2026-11-24",
         "name": "Dollarama",
+        "panoramax": "66881e83-4f2e-47fa-9d00-fc40f55d106d",
         "payment:american_express": "yes",
         "payment:cash": "yes",
         "payment:contactless": "yes",
@@ -3924,15 +3944,16 @@
         "payment:jcb": "yes",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
+        "phone": "+1-888-365-4266",
         "shop": "variety_store",
-        "website": "http://www.dollarama.ca/",
+        "website": "https://www.dollarama.com/en-CA/locations/on/burlington-2435-appleby-line?utm_source=openstreetmaps",
         "id": 1540281346,
         "type": "node",
         "_id_closest": 12900533065,
         "_type_closest": "node",
         "_lat_closest": 43.4051423,
         "_lon_closest": -79.8036596,
-        "_distance_meters": 31.0,
+        "_distance_meters": 34.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -3983,6 +4004,11 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2445",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "brand": "Sport Chek",
         "brand:wikidata": "Q3494037",
         "brand:wikipedia": "en:Sport Chek",
@@ -4004,16 +4030,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.803724,
-          43.405949
+          -79.803618,
+          43.405751
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2445",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "brand": "Winners",
         "brand:wikidata": "Q845257",
         "brand:wikipedia": "en:Winners",
+        "check_date": "2026-11-24",
         "name": "Winners",
         "opening_hours": "Mo-Fr 09:00-21:00, Sa 09:00-19:00, Su 10:00-18:00",
+        "panoramax": "e8ab061b-c06a-42a7-9996-98c71a917e33",
         "payment:american_express": "yes",
         "payment:cash": "yes",
         "payment:contactless": "yes",
@@ -4021,15 +4054,16 @@
         "payment:electronic_purses": "yes",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
+        "phone": "+1-905-332-7878",
         "shop": "department_store",
-        "website": "https://www.winners.ca",
+        "website": "https://www.winners.ca/?utm_source=openstreetmaps",
         "id": 1540281372,
         "type": "node",
-        "_id_closest": 12900533060,
+        "_id_closest": 12900533062,
         "_type_closest": "node",
-        "_lat_closest": 43.4060511,
-        "_lon_closest": -79.8041098,
-        "_distance_meters": 33.0,
+        "_lat_closest": 43.4056447,
+        "_lon_closest": -79.8038982,
+        "_distance_meters": 26.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -4805,14 +4839,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.801367,
+          -79.801399,
           43.328378
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "531",
+        "addr:postcode": "L7R 2G6",
+        "addr:province": "Ontario",
+        "addr:street": "Brant Street",
         "amenity": "pub",
         "check_date": "2026-06-15",
-        "name": "Joe Dogs",
+        "name": "Joe Dog's Gasbar Grill",
+        "outdoor_seating": "yes",
+        "phone": "+1-905-632-5110",
+        "website": "https://www.joedogs.com",
         "wheelchair": "limited",
         "id": 1617384828,
         "type": "node",
@@ -4820,7 +4862,7 @@
         "_type_closest": "way",
         "_lat_closest": 43.3287165,
         "_lon_closest": -79.8012497,
-        "_distance_meters": 39.0,
+        "_distance_meters": 40.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -5584,7 +5626,6 @@
       "properties": {
         "addr:city": "Burlington",
         "addr:housenumber": "694",
-        "addr:province": "On",
         "addr:street": "Spring Gardens Road",
         "air_conditioning": "yes",
         "amenity": "fast_food",
@@ -7098,7 +7139,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "2238",
         "addr:postcode": "L7P 1B5",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Mountainside Drive",
         "name": "For Your Convenience",
         "opening_hours": "Mo-Sa 07:00-20:00; Su 09:00-17:00",
@@ -7341,32 +7382,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.811528,
-          43.340784
-        ]
-      },
-      "properties": {
-        "amenity": "bus_station",
-        "bus": "yes",
-        "name": "Burlington Transit",
-        "note": "Burlington Transit buses",
-        "public_transport": "station",
-        "id": 1795097704,
-        "type": "node",
-        "_id_closest": 201514758,
-        "_type_closest": "way",
-        "_lat_closest": 43.3402324,
-        "_lon_closest": -79.8121583,
-        "_distance_meters": 80.0,
-        "_under_one_minute": 0,
-        "_under_two_minute": 1
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -79.795214,
           43.348789
         ]
@@ -7402,8 +7417,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.820664,
-          43.344237
+          -79.82067,
+          43.344213
         ]
       },
       "properties": {
@@ -7411,11 +7426,11 @@
         "source": "Bing",
         "id": 1800643184,
         "type": "node",
-        "_id_closest": 168882317,
+        "_id_closest": 168887921,
         "_type_closest": "way",
-        "_lat_closest": 43.3445289,
-        "_lon_closest": -79.820374,
-        "_distance_meters": 40.0,
+        "_lat_closest": 43.3438785,
+        "_lon_closest": -79.8208884,
+        "_distance_meters": 41.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -9878,7 +9893,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "1505",
         "addr:postcode": "L7P 3B6",
-        "addr:province": "On",
+        "addr:province": "Ontario",
         "addr:street": "Guelph Line",
         "brand": "Plato's Closet",
         "brand:wikidata": "Q61779112",
@@ -10192,14 +10207,25 @@
       "properties": {
         "addr:city": "Burlington",
         "addr:housenumber": "1860",
-        "addr:postcode": "L7L 6A1",
+        "addr:postcode": "L7L 0B7",
+        "addr:province": "ON",
         "addr:street": "Appleby Line",
+        "addr:unit": "23",
         "amenity": "restaurant",
-        "cuisine": "italian",
-        "name": "Industria Pizzeria & Bar",
-        "operator": "Tortoise Restaurant Group",
+        "branch": "Burlington",
+        "brand": "Industria",
+        "cuisine": "italian;pizza;pasta;salad;sandwich",
+        "description": "Pizzeria et bar italien sur Appleby Line : pizzas, p\u00e2tes, salades, sandwichs et cocktails. Terrasse, r\u00e9servations et commandes \u00e0 emporter.",
+        "email": "burlington@industriapizzeria.com",
+        "name": "Industria Pizzeria + Bar",
+        "opening_hours": "Mo-Th 11:30-22:00; Fr,Sa 11:30-23:00; Su 12:00-21:30",
         "outdoor_seating": "yes",
+        "phone": "+1 289-313-0010",
+        "reservation": "yes",
         "smoking": "no",
+        "takeaway": "yes",
+        "website": "https://industriapizzeria.com/locations/burlington",
+        "website:menu": "https://industriapizzeria.com/menu?region=ontario",
         "wheelchair": "yes",
         "id": 2589607847,
         "type": "node",
@@ -12566,7 +12592,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "414",
         "addr:postcode": "L7S 1T7",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Locust Street",
         "information": "office",
         "name": "Burlington Tourism Information",
@@ -13701,10 +13727,9 @@
         "addr:city": "Burlington",
         "addr:housenumber": "4380",
         "addr:postcode": "L7L 4X2",
-        "addr:province": "On",
         "addr:street": "Harvester Road",
         "addr:unit": "2",
-        "email": "mailto:burlington@sayal.com",
+        "email": "burlington@sayal.com",
         "fax": "+1-905-333-3466",
         "name": "Sayal Electronics",
         "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
@@ -19706,7 +19731,6 @@
         "addr:city": "Burlington",
         "addr:housenumber": "573",
         "addr:postcode": "L7S 2E8",
-        "addr:province": "On",
         "addr:street": "Maple Avenue",
         "addr:unit": "5",
         "amenity": "dentist",
@@ -22031,7 +22055,7 @@
         "type": "node",
         "_id_closest": 25837762,
         "_type_closest": "way",
-        "_lat_closest": 43.3405151,
+        "_lat_closest": 43.3405183,
         "_lon_closest": -79.8084371,
         "_distance_meters": 111.0,
         "_under_one_minute": 0,
@@ -28716,7 +28740,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "1505",
         "addr:postcode": "L7P 3B6",
-        "addr:province": "On",
+        "addr:province": "Ontario",
         "addr:street": "Guelph Line",
         "addr:unit": "10A",
         "amenity": "restaurant",
@@ -29086,15 +29110,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.803544,
-          43.406009
+          -79.803791,
+          43.406048
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2445",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "brand": "HomeSense",
         "brand:wikidata": "Q16844433",
         "brand:wikipedia": "en:HomeSense",
+        "check_date": "2026-11-24",
+        "contact:instagram": "https://www.instagram.com/homesensecanada/",
         "name": "HomeSense",
+        "panoramax": "e8ab061b-c06a-42a7-9996-98c71a917e33",
         "payment:american_express": "yes",
         "payment:cash": "yes",
         "payment:contactless": "yes",
@@ -29102,14 +29134,15 @@
         "payment:electronic_purses": "yes",
         "payment:mastercard": "yes",
         "payment:visa": "yes",
+        "phone": "+1-905-332-7878",
         "shop": "interior_decoration",
         "id": 7059201034,
         "type": "node",
-        "_id_closest": 462893005,
-        "_type_closest": "way",
-        "_lat_closest": 43.4063731,
-        "_lon_closest": -79.8037983,
-        "_distance_meters": 45.0,
+        "_id_closest": 12900533060,
+        "_type_closest": "node",
+        "_lat_closest": 43.4060511,
+        "_lon_closest": -79.8041098,
+        "_distance_meters": 26.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -29124,6 +29157,11 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2435",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "brand": "Carter's",
         "brand:wikidata": "Q5047083",
         "brand:wikipedia": "en:Carter's",
@@ -29148,26 +29186,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.804938,
-          43.404886
+          -79.804978,
+          43.40487
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2455",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "amenity": "restaurant",
         "brand": "Cora",
         "brand:wikidata": "Q2996960",
         "brand:wikipedia": "en:Cora (restaurant)",
         "cuisine": "breakfast",
+        "highchair": "yes",
+        "indoor_seating": "yes",
         "name": "Cora",
         "opening_hours": "Mo-Su 07:00-15:00",
-        "website": "https://www.chezcora.com",
+        "outdoor_seating": "no",
+        "panoramax": "2582021d-2e1d-4b35-ad7e-6a526366f5a1",
+        "phone": "+1-905-335-8300",
+        "reservation": "yes",
+        "self_service": "no",
+        "stars": "4.5",
+        "website": "https://www.chezcora.com/en/restaurants/ontario/Cora-Burlington-North?utm_source=openstreetmaps",
         "id": 7059201036,
         "type": "node",
         "_id_closest": 13046991456,
         "_type_closest": "node",
         "_lat_closest": 43.4049328,
         "_lon_closest": -79.8047632,
-        "_distance_meters": 15.0,
+        "_distance_meters": 19.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -29177,11 +29228,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.805043,
-          43.40497
+          -79.805048,
+          43.404998
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2455",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
         "alt_name": "Sally Beauty Supply",
         "brand": "Sally Beauty",
         "brand:wikidata": "Q7405065",
@@ -29195,7 +29251,7 @@
         "_type_closest": "node",
         "_lat_closest": 43.4049328,
         "_lon_closest": -79.8047632,
-        "_distance_meters": 23.0,
+        "_distance_meters": 24.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -29205,28 +29261,70 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.805182,
-          43.405074
+          -79.805261,
+          43.405066
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
         "addr:housenumber": "2455",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
         "addr:street": "Appleby Line",
         "addr:unit": "C5",
         "branch": "North Burlington",
         "brand:wikipedia": "en:Hallmark Cards",
+        "check_date": "2026-11-24",
         "fee": "yes",
         "leisure": "fitness_centre",
         "name": "Oxygen Yoga & Fitness",
+        "panoramax": "18d5b2bd-86a6-4cec-9c49-8b45cbe87e55",
         "phone": "+1-416-706-8009",
         "sport": "yoga",
-        "website": "https://www.oxygennorthburlington.com",
+        "website": "https://oxygenyogaandfitness.com/north-burlington/?utm_source=openstreetmaps",
         "id": 7059201038,
         "type": "node",
         "_id_closest": 140793041,
         "_type_closest": "way",
         "_lat_closest": 43.4052278,
         "_lon_closest": -79.8049922,
+        "_distance_meters": 28.0,
+        "_under_one_minute": 1,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.805264,
+          43.40516
+        ]
+      },
+      "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2455",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
+        "addr:unit": "C07",
+        "amenity": "prep_school",
+        "brand": "Kumon",
+        "brand:wikidata": "Q142054",
+        "brand:wikipedia": "en:Kumon",
+        "check_date": "2026-11-24",
+        "name": "Kumon Math and Reading Centre of Burlington - Appleby/Dundas",
+        "operator:wikidata": "Q142054",
+        "panoramax": "2b3f6d3a-744a-43cd-9f44-785e13b1b1f5",
+        "phone": "+1-289-787-0555",
+        "website": "https://www.kumon.com/burlington-appleby-dundas?utm_source=openstreetmaps",
+        "id": 7059201039,
+        "type": "node",
+        "_id_closest": 140793041,
+        "_type_closest": "way",
+        "_lat_closest": 43.4052278,
+        "_lon_closest": -79.8049922,
         "_distance_meters": 23.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
@@ -29237,46 +29335,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.805287,
-          43.405142
+          -79.805425,
+          43.405258
         ]
       },
       "properties": {
-        "amenity": "prep_school",
-        "brand": "Kumon",
-        "brand:wikidata": "Q142054",
-        "brand:wikipedia": "en:Kumon",
-        "name": "Kumon",
-        "id": 7059201039,
-        "type": "node",
-        "_id_closest": 140793041,
-        "_type_closest": "way",
-        "_lat_closest": 43.4052278,
-        "_lon_closest": -79.8049922,
-        "_distance_meters": 26.0,
-        "_under_one_minute": 1,
-        "_under_two_minute": 1
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.805436,
-          43.405249
-        ]
-      },
-      "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "2455",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
+        "addr:street": "Appleby Line",
+        "addr:unit": "10",
+        "check_date": "2026-11-24",
         "name": "The Brick Mattress Store",
+        "panoramax": "fb6bc280-5e9d-4c4e-a914-bbe81756c661",
+        "phone": "+1-905-635-3332",
         "shop": "bed",
+        "website": "https://www.thebrick.com/pages/store-appleby-mattress-store/?utm_source=openstreetmaps",
         "id": 7059201040,
         "type": "node",
         "_id_closest": 140793041,
         "_type_closest": "way",
         "_lat_closest": 43.4052278,
         "_lon_closest": -79.8049922,
-        "_distance_meters": 36.0,
+        "_distance_meters": 35.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -31509,7 +31591,7 @@
         "type": "node",
         "_id_closest": 25837762,
         "_type_closest": "way",
-        "_lat_closest": 43.3405151,
+        "_lat_closest": 43.3405183,
         "_lon_closest": -79.8084371,
         "_distance_meters": 71.0,
         "_under_one_minute": 1,
@@ -31591,7 +31673,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "3230",
         "addr:postcode": "L7N 3M9",
-        "addr:province": "On",
+        "addr:province": "Ontario",
         "addr:street": "Fairview Street",
         "brand": "Dollar Tree",
         "brand:wikidata": "Q5289230",
@@ -32945,7 +33027,6 @@
         "addr:city": "Burlington",
         "addr:housenumber": "1435",
         "addr:postcode": "L7R 3P9",
-        "addr:province": "On",
         "addr:street": "Plains Road East",
         "addr:unit": "5",
         "brand": "HearingLife",
@@ -33350,40 +33431,6 @@
         "_lat_closest": 43.3249885,
         "_lon_closest": -79.7993594,
         "_distance_meters": 59.0,
-        "_under_one_minute": 1,
-        "_under_two_minute": 1
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.814677,
-          43.335586
-        ]
-      },
-      "properties": {
-        "addr:city": "Burlington",
-        "addr:housenumber": "1881",
-        "addr:postcode": "L7S 2K4",
-        "addr:street": "Fairview Street",
-        "brand": "Staples",
-        "brand:wikidata": "Q17149420",
-        "brand:wikipedia": "en:Staples Canada",
-        "name": "Staples",
-        "operator": "Staples Canada",
-        "shop": "stationery",
-        "website": "https://stores.staples.ca/on/burlington/office-supplies-ca-14.html",
-        "website:en": "https://stores.staples.ca/on/burlington/office-supplies-ca-14.html",
-        "website:fr": "https://locations.bureauengros.com/on/burlington/fournitures-de-bureau-ca-14.html",
-        "id": 7212433902,
-        "type": "node",
-        "_id_closest": 148409592,
-        "_type_closest": "way",
-        "_lat_closest": 43.3356766,
-        "_lon_closest": -79.8150205,
-        "_distance_meters": 30.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -34217,7 +34264,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "560",
         "addr:postcode": "L7T 2E3",
-        "addr:province": "On",
+        "addr:province": "Ontario",
         "addr:street": "Plains Road East",
         "name": "Trek Bicycle Burlington",
         "opening_hours": "Su 12:00-17:00;Tu-Fr 10:00-18:00;Sa 10:00-17:00",
@@ -34417,8 +34464,21 @@
         ]
       },
       "properties": {
-        "name": "Blur Eyeware",
+        "addr:city": "Burlington",
+        "addr:housenumber": "1025",
+        "addr:postcode": "L7T 4K1",
+        "addr:province": "Ontario",
+        "addr:street": "Plains Road East",
+        "addr:unit": "105",
+        "instagram": "https://www.instagram.com/blinkbetterdrgoyal/",
+        "name": "Blink Better Optometry",
+        "opening_hours": "Mo-Th 10:00-17:00, Tu-We 10:00-19:00, Fr 10:00-16:00, Sa 10:00-15:00",
+        "payment:cheque": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1-905-633-9999",
         "shop": "optician",
+        "website": "https://blinkbetter.ca/",
         "id": 7770695805,
         "type": "node",
         "_id_closest": 13819265967,
@@ -37662,27 +37722,51 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.794563,
-          43.394222
+          -79.794485,
+          43.394093
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
         "addr:housenumber": "2030",
+        "addr:postcode": "L7L 6M6",
+        "addr:province": "Ontario",
         "addr:street": "Appleby Line",
+        "air_conditioning": "yes",
+        "alt_name": "Value Villat # 2144 @ Millcfroft Shopping Centre",
         "brand": "Value Village",
         "brand:wikidata": "Q135741450",
         "brand:wikipedia": "en:Savers",
+        "internet_access": "no",
+        "level": "0",
         "name": "Value Village",
         "opening_hours": "Mo-Sa 10:00-21:00; Su 10:00-19:00",
+        "payment:account_cards": "yes",
+        "payment:apple_pay": "yes",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:google_pay": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:mastercard_contactless": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
         "phone": "+1 289 812 0247",
+        "ref": "2144 (store number)",
+        "second_hand": "only",
         "shop": "second_hand",
+        "toilets": "yes",
         "website": "https://valuevillage.ca",
         "id": 9313422076,
         "type": "node",
-        "_id_closest": 13201499531,
+        "_id_closest": 13201499533,
         "_type_closest": "node",
-        "_lat_closest": 43.3943335,
-        "_lon_closest": -79.7939961,
+        "_lat_closest": 43.3942803,
+        "_lon_closest": -79.7939668,
         "_distance_meters": 47.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
@@ -38398,7 +38482,7 @@
         "type": "node",
         "_id_closest": 25837762,
         "_type_closest": "way",
-        "_lat_closest": 43.3405151,
+        "_lat_closest": 43.3405183,
         "_lon_closest": -79.8084371,
         "_distance_meters": 135.0,
         "_under_one_minute": 0,
@@ -38481,27 +38565,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.805369,
-          43.405196
+          -79.805411,
+          43.405159
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
         "addr:housenumber": "2455",
+        "addr:postcode": "L7L 0B6",
+        "addr:province": "Ontario",
         "addr:street": "Appleby Line",
         "addr:unit": "C8",
         "amenity": "dentist",
+        "check_date": "2026-11-24",
         "healthcare": "dentist",
-        "healthcare:speciality": "dentist",
-        "name": "Chagger Dental",
+        "healthcare:speciality": "dentist;orthodontics",
+        "name": "Chagger Dental Clinic Burlington",
+        "operator": "Chagger Dental",
+        "panoramax": "44280de7-14ea-4fe3-9a97-fcdf8a28a99b",
         "phone": "+1-905-336-0600",
-        "website": "https://www.chaggerdental.ca",
+        "website": "https://www.chaggerdental.ca/?utm_source=openstreetmaps",
         "id": 10096135107,
         "type": "node",
         "_id_closest": 140793041,
         "_type_closest": "way",
         "_lat_closest": 43.4052278,
         "_lon_closest": -79.8049922,
-        "_distance_meters": 31.0,
+        "_distance_meters": 35.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -38681,6 +38771,7 @@
         "brand": "IKEA",
         "brand:wikidata": "Q54078",
         "cuisine": "swedish",
+        "drive_through": "no",
         "internet_access": "wlan",
         "internet_access:fee": "no",
         "internet_access:ssid": "IKEA WiFi",
@@ -38688,7 +38779,7 @@
         "name": "IKEA Restaurant",
         "name:en": "IKEA Restaurant",
         "name:ru": "\u0420\u0435\u0441\u0442\u043e\u0440\u0430\u043d \u0418\u041a\u0415\u0410",
-        "opening_hours": "Mo-Su 09:00-20:00",
+        "opening_hours": "Mo-Fr 09:30-20:00; Sa-Su 09:00-20:00",
         "takeaway": "yes",
         "id": 10138397000,
         "type": "node",
@@ -38999,9 +39090,9 @@
         "type": "node",
         "_id_closest": 25837762,
         "_type_closest": "way",
-        "_lat_closest": 43.3405151,
+        "_lat_closest": 43.3405183,
         "_lon_closest": -79.8084371,
-        "_distance_meters": 99.0,
+        "_distance_meters": 100.0,
         "_under_one_minute": 0,
         "_under_two_minute": 1
       }
@@ -40818,7 +40909,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "4155",
         "addr:postcode": "L7L 2A4",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Fairview Street",
         "name": "Team Aquatic",
         "opening_hours": "Tu-We 10:00-17:00; Th 10:00-19:00; Fr 10:00-17:00; Sa 10:00-16:00",
@@ -40849,7 +40940,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "4155",
         "addr:postcode": "L7L 2A4",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Fairview Street",
         "name": "Swadesh Supermarket",
         "opening_hours": "Mo-Su 09:00-22:00",
@@ -41624,8 +41715,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.822138,
-          43.343948
+          -79.822035,
+          43.344228
         ]
       },
       "properties": {
@@ -41651,8 +41742,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.82183,
-          43.344398
+          -79.821786,
+          43.344515
         ]
       },
       "properties": {
@@ -41667,8 +41758,8 @@
         "_type_closest": "way",
         "_lat_closest": 43.3448701,
         "_lon_closest": -79.820944,
-        "_distance_meters": 89.0,
-        "_under_one_minute": 0,
+        "_distance_meters": 79.0,
+        "_under_one_minute": 1,
         "_under_two_minute": 1
       }
     },
@@ -41677,8 +41768,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.8221,
-          43.344157
+          -79.822215,
+          43.344123
         ]
       },
       "properties": {
@@ -41692,7 +41783,7 @@
         "_type_closest": "way",
         "_lat_closest": 43.3438785,
         "_lon_closest": -79.8208884,
-        "_distance_meters": 103.0,
+        "_distance_meters": 111.0,
         "_under_one_minute": 0,
         "_under_two_minute": 1
       }
@@ -41896,7 +41987,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "1447",
         "addr:postcode": "L7S 1B3",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Lakeshore Road",
         "brand": "Circle K",
         "brand:wikidata": "Q3268010",
@@ -42808,14 +42899,8 @@
         "addr:postcode": "L7P 5A8",
         "addr:province": "Ontario",
         "addr:street": "Mountain Grove Avenue",
-        "amenity": "cafe",
-        "cafe": "board_game",
-        "email": "info@nostalgiagamescafe.com",
-        "name": "Nostalgia Games Cafe",
-        "phone": "+1-289-337-9752",
-        "reservation": "yes",
-        "website": "https://www.nostalgiagamescafe.com",
-        "website:menu": "https://www.nostalgiagamescafe.com/menu",
+        "check_date": "2026-11-04",
+        "shop": "vacant",
         "id": 13349000620,
         "type": "node",
         "_id_closest": 264545853,
@@ -42901,12 +42986,12 @@
         "addr:city": "Burlington",
         "addr:housenumber": "2258",
         "addr:postcode": "L7P 1B7",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Mountainside Drive",
-        "email": "mailto:info@foodforlife.ca",
+        "email": "info@foodforlife.ca",
         "membership": "required",
         "name": "Food For Life",
-        "opening_hours": "Mo-Th 08:30-16:30;Fr 08:30-15:00",
+        "opening_hours": "Mo-Th 08:30-16:30; Fr 08:30-15:00",
         "phone": "+1-905-635-1106",
         "reservation": "required",
         "shop": "food",
@@ -44282,6 +44367,156 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -79.80952,
+          43.340595
+        ]
+      },
+      "properties": {
+        "information": "visitor_centre",
+        "name": "Burlington Transit",
+        "tourism": "information",
+        "id": 14272173113,
+        "type": "node",
+        "_id_closest": 25837762,
+        "_type_closest": "way",
+        "_lat_closest": 43.3405183,
+        "_lon_closest": -79.8084371,
+        "_distance_meters": 88.0,
+        "_under_one_minute": 0,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.818356,
+          43.337328
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "11-1401",
+        "addr:postcode": "L7R 0C2",
+        "addr:street": "Plains Road East",
+        "amenity": "cafe",
+        "cuisine": "bagel;breakfast;cake;coffee_shop;donut;sandwich",
+        "diet:vegan": "yes",
+        "name": "bloomer's Burlington",
+        "phone": "+1-905-333-5933",
+        "website": "https://www.bloomersto.com/",
+        "id": 14331939901,
+        "type": "node",
+        "_id_closest": 12748932964,
+        "_type_closest": "node",
+        "_lat_closest": 43.3369752,
+        "_lon_closest": -79.8190367,
+        "_distance_meters": 68.0,
+        "_under_one_minute": 1,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.81448,
+          43.335694
+        ]
+      },
+      "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "1881",
+        "addr:postcode": "L7S 2K4",
+        "addr:province": "Ontario",
+        "addr:street": "Fairview Street",
+        "air_conditioning": "yes",
+        "name": "Ethnic Supermarket",
+        "opening_date": "2026-11-19",
+        "operator": "Ethnic Supermarket",
+        "phone": "+1-905-631-5858",
+        "shop": "supermarket",
+        "website": "https://ethnicsupermarket.ca",
+        "id": 14357700388,
+        "type": "node",
+        "_id_closest": 12943895537,
+        "_type_closest": "node",
+        "_lat_closest": 43.3355959,
+        "_lon_closest": -79.8142816,
+        "_distance_meters": 19.0,
+        "_under_one_minute": 1,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.801634,
+          43.328491
+        ]
+      },
+      "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "533",
+        "addr:postcode": "L7R 2G6",
+        "addr:province": "Ontario",
+        "addr:street": "Brant Street",
+        "amenity": "dojo",
+        "name": "REVO Jiu Jitsu",
+        "phone": "+1-905-617-4523",
+        "sport": "jiu-jitsu",
+        "website": "https://revojiujitsu.com",
+        "id": 14366104155,
+        "type": "node",
+        "_id_closest": 167860741,
+        "_type_closest": "way",
+        "_lat_closest": 43.3287165,
+        "_lon_closest": -79.8012497,
+        "_distance_meters": 40.0,
+        "_under_one_minute": 1,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.817519,
+          43.339471
+        ]
+      },
+      "properties": {
+        "addr:housenumber": "1035",
+        "addr:street": "Brant Street",
+        "amenity": "restaurant",
+        "check_date": "2026-11-14",
+        "check_date:opening_hours": "2026-11-14",
+        "contact:instagram": "mishmishmezza",
+        "cuisine": "lebanese",
+        "name": "Mish Mish Mezza",
+        "opening_hours": "Su-Th 11:00-23:00; Fr-Sa 11:00-00:00",
+        "phone": "+1-905-632-3668",
+        "website": "http://mishmishmezza.ca",
+        "id": 14379013101,
+        "type": "node",
+        "_id_closest": 291671827,
+        "_type_closest": "way",
+        "_lat_closest": 43.3391585,
+        "_lon_closest": -79.8173875,
+        "_distance_meters": 36.0,
+        "_under_one_minute": 1,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.79352,
           43.348346
         ]
@@ -45229,8 +45464,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -79.821413,
-          43.344296
+          -79.821406,
+          43.344278
         ]
       },
       "properties": {
@@ -45256,7 +45491,7 @@
         "_type_closest": "way",
         "_lat_closest": 43.3438785,
         "_lon_closest": -79.8208884,
-        "_distance_meters": 63.0,
+        "_distance_meters": 61.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
@@ -45369,20 +45604,29 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
         "addr:housenumber": "1065",
         "addr:postcode": "L7T 4K1",
+        "addr:province": "Ontario",
         "addr:street": "Plains Road East",
+        "air_conditioning": "no",
         "branch": "Burlington",
         "brand": "IKEA",
         "brand:wikidata": "Q54078",
         "brand:wikipedia": "en:IKEA",
         "building": "retail",
-        "check_date": "2025-05-18",
+        "check_date": "2026-10-24",
         "internet_access": "wlan",
         "internet_access:fee": "no",
         "internet_access:ssid": "IKEA WiFi",
         "name": "IKEA",
-        "opening_hours": "Mo-Su 09:00-21:00",
+        "opening_hours": "Mo-Fr 10:00-21:00; Sa-Su 09:00-21:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+1-866-866-4532",
         "shop": "furniture",
         "toilets:wheelchair": "yes",
         "website": "https://www.ikea.com/ca/en/",
@@ -48456,7 +48700,7 @@
         "addr:postcode": "L7S 1X2",
         "addr:street": "Hager Avenue",
         "amenity": "social_facility",
-        "building": "yes",
+        "building": "apartments",
         "name": "Wellington Park Care Centre",
         "social_facility": "nursing_home",
         "social_facility:for": "senior",
@@ -49006,7 +49250,10 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
         "addr:housenumber": "3050",
+        "addr:postcode": "L7M 4M9",
+        "addr:province": "Ontario",
         "addr:street": "Davidson Ct",
         "alt_name": "Home Depot",
         "brand": "The Home Depot",
@@ -49014,11 +49261,20 @@
         "brand:wikipedia": "en:The Home Depot",
         "building": "retail",
         "building:levels": "1",
+        "changing_table": "yes",
+        "check_date": "2026-11-24",
+        "loc_name": "Home Depot # 7021",
         "name": "The Home Depot",
         "opening_hours": "Mo-Fr 06:00-21:00; Sa 07:00-21:00; Su 07:00-20:00",
+        "panoramax": "e5d1abec-15de-430a-897b-ecfdd6f36061",
+        "ref": "7021 (store number)",
         "shop": "doityourself",
         "source": "Yahoo",
-        "website": "http://www.homedepot.ca/",
+        "stroller": "yes",
+        "toilets": "yes",
+        "toilets:menstrual_products": "no",
+        "toilets:wheelchair": "yes",
+        "website": "https://stores.homedepot.ca/on/burlington/home-improvement-burlington-on-7021.html?utm_source=openstreetmaps",
         "id": 53786505,
         "type": "way",
         "_id_closest": 12919537671,
@@ -54371,7 +54627,6 @@
         "addr:city": "Burlington",
         "addr:housenumber": "1030",
         "addr:postcode": "L7R 0B2",
-        "addr:province": "On",
         "addr:street": "Brant Street",
         "alt_name": "MEC",
         "brand": "MEC Mountain Equipment Company",
@@ -60177,7 +60432,7 @@
         "addr:city": "Burlington",
         "addr:housenumber": "440",
         "addr:postcode": "L7S 1T7",
-        "addr:province": "On",
+        "addr:province": "ON",
         "addr:street": "Locust Street",
         "amenity": "theatre",
         "building": "yes",
@@ -60332,6 +60587,8 @@
         "isced:level": "3",
         "mascot": "Huskies",
         "name": "Dr. Frank J. Hayden Secondary School",
+        "name:etymology": "Frank Hayden, academic and Special Olympics pioneer",
+        "name:etymology:wikidata": "Q24191288",
         "operator": "Halton District School Board",
         "operator:short": "HDSB",
         "operator:type": "public",
@@ -60343,6 +60600,7 @@
         "start_date": "2013-09-01",
         "website": "https://dfh.hdsb.ca/",
         "wikidata": "Q18388723",
+        "wikipedia": "en:Dr. Frank J. Hayden Secondary School",
         "id": 240817079,
         "type": "way",
         "_id_closest": 355199129,
@@ -66737,7 +66995,7 @@
       },
       "properties": {
         "leisure": "garden",
-        "name": "Laking Garden",
+        "name": "RBG Laking Garden",
         "id": 394642239,
         "type": "way",
         "_id_closest": 24411139,
@@ -69337,7 +69595,7 @@
         "name": "Homewood Suites by Hilton Burlington",
         "official_name": "Homewood Suites by Hilton",
         "tourism": "hotel",
-        "website": "https://www.hilton.com/en/hotels/ontbuhw-homewood-suites-burlington/?SEO_id=GMB-AMER-HG-ONTBUHW&y_source=1_MjA4NTM0Mi03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+        "website": "https://www.hilton.com/en/hotels/ontbuhw-homewood-suites-burlington/?SEO_id=GMB-AMER-HG-ONTBUHW",
         "id": 833992789,
         "type": "way",
         "_id_closest": 265093369,
@@ -72289,6 +72547,28 @@
         "_lat_closest": 43.3795837,
         "_lon_closest": -79.7564337,
         "_distance_meters": 78.0,
+        "_under_one_minute": 1,
+        "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.801464,
+          43.328332
+        ]
+      },
+      "properties": {
+        "leisure": "outdoor_seating",
+        "id": 1577607521,
+        "type": "way",
+        "_id_closest": 167860741,
+        "_type_closest": "way",
+        "_lat_closest": 43.3287165,
+        "_lon_closest": -79.8012497,
+        "_distance_meters": 46.0,
         "_under_one_minute": 1,
         "_under_two_minute": 1
       }
