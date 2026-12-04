@@ -5206,10 +5206,42 @@
         ]
       },
       "properties": {
+        "addr:city": "Burlington",
+        "addr:housenumber": "3011",
+        "addr:postcode": "L7R 1K3",
+        "addr:province": "Ontario",
+        "addr:street": "New Street",
         "amenity": "cafe",
-        "check_date": "2026-01-24",
-        "name": "JC's Bagels",
-        "opening_hours": "Tu-Sa 08:00-15:00",
+        "check_date": "2026-12-01",
+        "contact:facebook": "https://www.facebook.com/jcshotbagels/",
+        "contact:instagram": "https://www.instagram.com/jcshotbagels",
+        "cuisine": "bagel;breakfast;lunch;coffee_shop",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "JC's Hot Bagels",
+        "opening_hours": "Mo-Su  07:00-15:00",
+        "outdoor_seating": "yes",
+        "panoramax": "db3fb6df-a524-4be9-9dcb-b5cd6d6ca7f6",
+        "payment:apple_pay": "yes",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:google_pay": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:mastercard_contactless": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "payment:visa_electron": "yes",
+        "phone": "+1-905-631-6258",
+        "stroller": "yes",
+        "toilets": "yes",
+        "toilets:wheelchair": "yes",
+        "website": "https://jcshotbagels.com/?utm_source=openstreetmaps",
+        "website:menu": "https://jcshotbagels.com/menu/",
         "id": 1619221697,
         "type": "node",
         "_id_closest": 11931748273,
@@ -22927,7 +22959,11 @@
         ]
       },
       "properties": {
+        "access": "yes",
         "amenity": "toilets",
+        "check_date": "2026-11-28",
+        "check_date:wheelchair": "2026-11-28",
+        "wheelchair": "yes",
         "id": 6629362803,
         "type": "node",
         "_id_closest": 11615021111,
@@ -44198,6 +44234,8 @@
       },
       "properties": {
         "amenity": "charging_station",
+        "check_date:socket": "2026-12-02",
+        "socket:type1": "2",
         "id": 14185305908,
         "type": "node",
         "_id_closest": 12915598620,
@@ -44510,6 +44548,29 @@
         "_distance_meters": 110.0,
         "_under_one_minute": 0,
         "_under_two_minute": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.790787,
+          43.335441
+        ]
+      },
+      "properties": {
+        "check_date": "2026-12-03",
+        "leisure": "bandstand",
+        "id": 14444825933,
+        "type": "node",
+        "_id_closest": 11931748273,
+        "_type_closest": "node",
+        "_lat_closest": 43.335023,
+        "_lon_closest": -79.7929693,
+        "_distance_meters": 183.0,
+        "_under_one_minute": 0,
+        "_under_two_minute": 0
       }
     },
     {
@@ -47742,19 +47803,29 @@
         ]
       },
       "properties": {
+        "access": "yes",
         "addr:city": "Burlington",
         "addr:housenumber": "2331",
         "addr:postcode": "L7R 1J4",
+        "addr:province": "Ontario",
         "addr:street": "New Street",
+        "air_conditioning": "yes",
         "amenity": "library",
         "building": "yes",
-        "check_date": "2025-10-15",
+        "changing_table": "yes",
+        "check_date": "2026-12-02",
+        "indoor_seating": "yes",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
         "name": "Burlington Public Library - Central Branch",
         "opening_hours": "Mo-Th 09:00-21:00, Fr 09:00-18:00, Sa 09:00-17:00, Su 13:00-17:00",
         "operator": "Burlington Public Library",
         "operator:type": "public",
+        "panoramax": "08317fed-1db5-473d-9d38-b3987b405dd4",
         "phone": "+1-905-639-3611",
-        "website": "https://www.bpl.on.ca/",
+        "toilets": "yes",
+        "website": "https://www.bpl.on.ca/utm_source=openstreetmaps",
+        "wheelchair": "yes",
         "wikidata": "Q53677846",
         "id": 43938376,
         "type": "way",
@@ -51497,6 +51568,10 @@
         ]
       },
       "properties": {
+        "access": "yes",
+        "covered": "no",
+        "fee": "no",
+        "indoor": "no",
         "leisure": "pitch",
         "lit": "no",
         "source": "Bing",
@@ -51573,7 +51648,9 @@
         ]
       },
       "properties": {
+        "access": "yes",
         "leisure": "pitch",
+        "name": "Central Park F1 Soccer Field",
         "source": "Bing",
         "sport": "soccer",
         "surface": "grass",
@@ -51598,6 +51675,7 @@
         ]
       },
       "properties": {
+        "access": "yes",
         "leisure": "pitch",
         "source": "Bing",
         "sport": "baseball",
@@ -53362,11 +53440,16 @@
         ]
       },
       "properties": {
+        "access": "yes",
+        "covered": "no",
+        "fee": "no",
+        "indoor": "no",
         "leisure": "pitch",
         "lit": "no",
+        "name": "Central Park F2 Soccer Field",
         "source": "Bing",
         "sport": "soccer",
-        "surface": "fine_gravel",
+        "surface": "grass",
         "id": 148741587,
         "type": "way",
         "_id_closest": 11931748273,
@@ -53388,8 +53471,15 @@
         ]
       },
       "properties": {
+        "access": "yes",
+        "addr:city": "Burlington",
+        "addr:province": "Ontario",
+        "covered": "no",
+        "fee": "no",
+        "indoor": "no",
         "leisure": "pitch",
         "lit": "no",
+        "name": "Central Park F3 Soccer Field",
         "source": "Bing",
         "sport": "soccer",
         "surface": "grass",
