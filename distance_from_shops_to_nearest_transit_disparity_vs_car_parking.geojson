@@ -13672,6 +13672,7 @@
       },
       "properties": {
         "amenity": "vending_machine",
+        "indoor": "yes",
         "name": "GO Transit",
         "vending": "public_transport_tickets",
         "id": 3244794815,
@@ -50934,8 +50935,9 @@
         "addr:housenumber": "5377",
         "addr:street": "Walker's Line",
         "leisure": "golf_course",
+        "name": "Mt. Nemo Golf Club",
         "sport": "golf",
-        "website": "https://indianwellsgolfclub.ca/",
+        "website": "https://www.mountnemogolfclub.ca/",
         "id": 43937480,
         "type": "way",
         "_id_closest": 1677403721,
